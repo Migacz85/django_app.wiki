@@ -6,7 +6,6 @@ is using automated script that is provided on this repository.
 ## Install project using provided script 
 *Unix/Linux/Mac only*
 
-
 1. Clone project `git clone https://github.com/Migacz85/django_app.git`
 2. Inside cloned project run script `source deploy.sh`
 3. You will have 3 options to choose:
@@ -25,7 +24,7 @@ Search for following lines of code  to set up your environment:
   export SECRET_KEY=$(<secret.key)
 ```
 
-*Note !*  You can check your environmental variables on your system by typing `env`
+Note !*  You can check your environmental variables on your system by typing `env`
 in console. This command will print them all. Be careful to not overwrite them. 
 
 *Note 2 !* Once you will set environmental variables deleting them from the script is not enough. To
