@@ -1,0 +1,78 @@
+# Create new Django project
+
+You can achieve that starting from scratch and use manual method.  or use
+deploy script that will do everything for you. I recommend to use deploy.sh
+script because is speed up the process.
+
+## Install Django using deploy.sh script
+
+In order this to work its crucial that you have installed following dependencies:
+
+- heroku [Installation steps](	https://devcenter.heroku.com/articles/heroku-cli)
+- sed 
+- git 
+- python venv (virtual environment)
+
+Without this dependencies installed script will **FAIL**
+
+*If I missed some dependencies issues are welcome.*
+
+1. Download script using command:
+
+`wget  https://raw.githubusercontent.com/Migacz85/django_app/master/deploy.sh`
+
+2. Run the script `bash deploy.sh`
+3. You will have 3 options to choose:
+	- Start new project 
+	- Create remote repository on heroku
+	- Run server and develop locally  
+4. Type 1 and press enter
+
+This will:
+- Install Django locally
+- Make admin
+- Create new secret key that will be stored in secret.key file and env SECRET_KEY 
+- Create env variables:
+	- DEVELOPMENT and set to true
+  - SECRET_KEY and set it to the value of generated secret.key file
+  - HOSTNAME and set it to 'localhost'
+- Setup default settings.py file and set:
+	- whitenoise,
+ 	- static files,
+	- when developing locally 
+		- sqlite3.db will be used
+	- when developing remotely
+		- If env  DATABASE_URL will be set Django will automatically switch to using that database
+		- If HOSTNAME will be set it will be added to ALLOWED_HOST  
+- Initialize git, (Can be skipped)
+- Make first commit (Can be skipped)
+- Create new repository on github and push it there.(Can be skipped)
+
+*Note*! This script will ask you about project name. Watch carefully output because if you will
+provide for example bad name of project it would fail. 
+
+## Manually install project 
+
+If you have a complete different idea of web app you can start your own new
+project by executing this steps: 
+
+1. First enter to virtual environment (You can find this information above)
+2. Install Django:
+`sudo pip3 install django`
+3. Start new project in (the command will generate project in root directory)
+`django-admin startproject your_project_name .` 
+4. You can now run the server and check if its running
+ ` python3 manage.py runserver localhost:5000`
+5. Create your own app: (Close piece of functionality in django)
+
+`django-admnin startapp your_app_name`
+
+### Small tip to get started
+
+views.py - file that handles request and response to the browser code is
+organised in classes
+
+urls.py  - You should include your classes from views.py
+in order to assign them to different urls in urlpatterns list.
+
+

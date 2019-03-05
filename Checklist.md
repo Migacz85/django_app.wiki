@@ -1,16 +1,4 @@
-
 # Assessment criteria for 4 project (Data Centric Development)
-
-
-Hello everyone!
-
-So here we have all the criteria that are taken for assessment of database 4 project in one clean easy access markdown document! 
-
-- Don't leave your editor while checking your criteria for project :)
-- Get better understanding from what grade is coming from. 
-- Get instant access to requirements.   
-
-Just tick them [x] while developing. It can be used in case of previous projects - just delete not applicable section.
 
 ## Application Features
 ## App logic
@@ -130,7 +118,7 @@ Debug mode (e.g. in Flask or Django) is disabled for the deployed version
 - [ ] All resources on the site are easy to find, allowing users to navigate the layout of the site intuitively.	
 - [ ] The site’s navigation is consistent and reasoned.	
 - [ ] There is never a need to use the Back button to move through the site.	
-- [ ] For any external links, the target=”_blank” attribute is used.	
+- [ ] For any external links, the `target=”_blank”` attribute is used.	
 - [ ] There are no broken links.
 
 ### Ease of Use
