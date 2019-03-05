@@ -1,7 +1,17 @@
-## Start developing this project 
+:!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Install project using provided script](#install-project-using-provided-script)
+- [Manually start the project using this commands](#manually-start-the-project-using-this-commands)
+    - [Tip: Quick entering to virtual environment and starting the server](#tip-quick-entering-to-virtual-environment-and-starting-the-server)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 There are two methods to start developing this project one is manual and second
 is using automated script that is provided on this repository.
+
 
 ## Install project using provided script 
 *Unix/Linux/Mac only*
@@ -63,14 +73,5 @@ Remember to update your shell with new settings (select .zshrc, .bashrc, or
 whatever file you are currently using to control your shell):
 
 `source ~/.bashrc` 
-
-6. In settings.py, find this list variable and add name of your app folder:
-
-`INSTALLED_APPS = ['your_app_name' ]`  
-
-7. Don't forget to add your site  to 'ALLOWED_HOSTS' variable.
-
-8. In `your_app_name` create your logic using functions in `views.py` and connect
-them with `urls.py` to execute.
 
 

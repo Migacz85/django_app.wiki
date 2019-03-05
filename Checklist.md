@@ -1,3 +1,47 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Assessment criteria for 4 project (Data Centric Development)](#assessment-criteria-for-4-project-data-centric-development)
+  - [Application Features](#application-features)
+  - [App logic](#app-logic)
+    - [Cross-app logic](#cross-app-logic)
+    - [E-commerce](#e-commerce)
+    - [Authentication and Security](#authentication-and-security)
+  - [Code Quality](#code-quality)
+    - [Appropriate use of Django](#appropriate-use-of-django)
+  - [Code Quality](#code-quality-1)
+    - [Appropriate use of Python](#appropriate-use-of-python)
+    - [Appropriate use of the template language](#appropriate-use-of-the-template-language)
+  - [Software Development practises](#software-development-practises)
+    - [Data Store Integration](#data-store-integration)
+    - [Deployment Implementation](#deployment-implementation)
+    - [Deployment Write-up](#deployment-write-up)
+    - [Appropriate use of JavaScript](#appropriate-use-of-javascript)
+    - [Appropriate use of JavaScript APIs (if used)](#appropriate-use-of-javascript-apis-if-used)
+  - [Usability and Real-World application](#usability-and-real-world-application)
+    - [Project Purpose](#project-purpose)
+    - [UX design](#ux-design)
+    - [Navigation](#navigation)
+    - [Ease of Use](#ease-of-use)
+    - [Information Architecture](#information-architecture)
+    - [Defensive Design](#defensive-design)
+  - [Layout and Visual Impact](#layout-and-visual-impact)
+    - [Responsive Design](#responsive-design)
+    - [Appropriate use of HTML5](#appropriate-use-of-html5)
+    - [Appropriate use of CSS3](#appropriate-use-of-css3)
+    - [Appropriate use of code](#appropriate-use-of-code)
+  - [Software Development Practices](#software-development-practices)
+    - [Directory Structure and File Naming](#directory-structure-and-file-naming)
+    - [Version Control](#version-control)
+    - [Testing write-up](#testing-write-up)
+    - [Readme file](#readme-file)
+    - [Comments](#comments)
+    - [Deployment implementation](#deployment-implementation)
+    - [Deployment write-up](#deployment-write-up)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Assessment criteria for 4 project (Data Centric Development)
 
 ## Application Features

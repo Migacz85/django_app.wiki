@@ -1,10 +1,18 @@
-# Create new Django project
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Install preconfigured  Django using deploy.sh script](#install-preconfigured--django-using-deploysh-script)
+- [Install Django from scratch](#install-django-from-scratch)
+  - [Small tip to get started](#small-tip-to-get-started)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 You can achieve that starting from scratch and use manual method.  or use
 deploy script that will do everything for you. I recommend to use deploy.sh
 script because is speed up the process.
 
-## Install Django using deploy.sh script
+## Install preconfigured  Django using deploy.sh script
 
 In order this to work its crucial that you have installed following
 dependencies:
@@ -67,7 +75,7 @@ For custom behaviour different ports, or value of env variables simply edit
 *Note*! This script will ask you about project name. Watch carefully output
 because if you will provide for example incorrect name of project it would fail. 
 
-## Manually install project 
+## Install Django from scratch
 
 If you have a complete different idea of web app you can start your own new
 project by executing this steps: 
