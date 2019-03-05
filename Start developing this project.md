@@ -26,7 +26,7 @@ Search for following lines of code  to set up your environment:
   port = 5003
 	export DEVELOPMENT=1
 	export HOSTNAME='localhost'
-  export SECRET_KEY=$(<secret.key)
+	export SECRET_KEY=$(<secret.key)
 ```
 
 Note !*  You can check your environmental variables on your system by typing `env`
@@ -36,7 +36,7 @@ in console. This command will print them all. Be careful to not overwrite them.
 delete them you need to explicitly use `unset MYENV`.
 
 
-## Manually start the project using this commands
+## Manually start project using this commands
 To start developing the  project locally you need to make following steps:
 
 1. Clone project 
