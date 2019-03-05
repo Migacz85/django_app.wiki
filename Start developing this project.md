@@ -1,4 +1,4 @@
-:!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
@@ -7,11 +7,6 @@
     - [Tip: Quick entering to virtual environment and starting the server](#tip-quick-entering-to-virtual-environment-and-starting-the-server)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-
-There are two methods to start developing this project one is manual and second
-is using automated script that is provided on this repository.
-
 
 ## Install project using provided script 
 *Unix/Linux/Mac only*

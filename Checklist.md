@@ -69,6 +69,7 @@
 - [ ] Successful and unsuccessful purchases are indicated to the user with a helpful message.
 
 ### Authentication and Security
+
 - [ ] Any functionality that requires log-in is available only to logged-in users (and anonymous users are redirected to login).
 - [ ] The log-in and registration pages are only available to anonymous users (and logged-in users are redirected out automatically).
 - [ ] Users are never asked to submit data that the site already has, e.g., if you have a Contact Us form, don’t ask for the email of a logged-in user.
@@ -81,6 +82,7 @@
 ## Code Quality
 
 ### Appropriate use of Django
+
 The Django file structure is consistent and logical, following the Django conventions.
 All logic appears in the component where it is best suited. e.g., data handling logic is in the models, business logic is in the views
 There is no unneeded complexity.

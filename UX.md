@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [UX](#ux)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## UX
  
 Use this section to provide insight into your UX process, focusing on who this
