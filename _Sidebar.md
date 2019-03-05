@@ -8,7 +8,8 @@
 * [Create new django project](http://github.com/Migacz85/django_app/wiki/Create-new-django-project)
 * [Deploy your project on heroku](http://github.com/Migacz85/django_app/wiki/Deploy-on-heroku)
 * [Create new django project](http://github.com/Migacz85/django_app/wiki/Create-new-django-project)
-* [Database from cli](http://github.com/Migacz85/django_app/wiki/database)
+* [Sqlite3 and admin creation.md](http://github.com/Migacz85/django_app/wiki/Sqlite3-and-admin-creation.md)
+
 
 **Requirements**
 

@@ -6,9 +6,11 @@ script because is speed up the process.
 
 ## Install Django using deploy.sh script
 
-In order this to work its crucial that you have installed following dependencies:
+In order this to work its crucial that you have installed following
+dependencies:
 
-- heroku [Installation steps](	https://devcenter.heroku.com/articles/heroku-cli)
+- heroku [Installation steps](
+  https://devcenter.heroku.com/articles/heroku-cli)
 - sed 
 - git 
 - python venv (virtual environment)
@@ -31,25 +33,39 @@ Without this dependencies installed script will **FAIL**
 This will:
 - Install Django locally
 - Make admin
-- Create new secret key that will be stored in secret.key file and env SECRET_KEY 
+- Create new secret key that will be stored in secret.key file and env
+  SECRET_KEY 
 - Create env variables:
 	- DEVELOPMENT and set to true
-  - SECRET_KEY and set it to the value of generated secret.key file
-  - HOSTNAME and set it to 'localhost'
+	- SECRET_KEY and set it to the value of generated secret.key file
+	- HOSTNAME and set it to 'localhost'
 - Setup default settings.py file and set:
 	- whitenoise,
- 	- static files,
+	- static files,
 	- when developing locally 
 		- sqlite3.db will be used
 	- when developing remotely
-		- If env  DATABASE_URL will be set Django will automatically switch to using that database
+		- If env  DATABASE_URL will be set Django will automatically switch to
+		  using that database
 		- If HOSTNAME will be set it will be added to ALLOWED_HOST  
 - Initialize git, (Can be skipped)
 - Make first commit (Can be skipped)
 - Create new repository on github and push it there.(Can be skipped)
 
-*Note*! This script will ask you about project name. Watch carefully output because if you will
-provide for example bad name of project it would fail. 
+Whole process should take minutes and on the end you should have installed
+and configured Django that will be ready to run on your local host and be
+easy to deploy on heroku after all.
+
+In order to start your server **source** script: 
+
+- `source deploy.sh`
+- open your browser on localhost:5003
+
+For custom behaviour different ports, or value of env variables simply edit 
+`deploy.sh` scipt.
+
+*Note*! This script will ask you about project name. Watch carefully output
+because if you will provide for example incorrect name of project it would fail. 
 
 ## Manually install project 
 
@@ -57,12 +73,11 @@ If you have a complete different idea of web app you can start your own new
 project by executing this steps: 
 
 1. First enter to virtual environment (You can find this information above)
-2. Install Django:
-`sudo pip3 install django`
+2. Install Django: `sudo pip3 install django`
 3. Start new project in (the command will generate project in root directory)
 `django-admin startproject your_project_name .` 
-4. You can now run the server and check if its running
- ` python3 manage.py runserver localhost:5000`
+4. You can now run the server and check if its running ` python3 manage.py
+runserver localhost:5000`
 5. Create your own app: (Close piece of functionality in django)
 
 `django-admnin startapp your_app_name`
@@ -72,7 +87,17 @@ project by executing this steps:
 views.py - file that handles request and response to the browser code is
 organised in classes
 
-urls.py  - You should include your classes from views.py
-in order to assign them to different urls in urlpatterns list.
+urls.py  - You should include your classes from views.py in order to assign
+them to different urls in urlpatterns list.
+
+
+6. In settings.py, find this list variable and add name of your app folder:
+
+`INSTALLED_APPS = ['your_app_name' ]`  
+
+7. Don't forget to add your site  to 'ALLOWED_HOSTS' variable.
+
+8. In `your_app_name` create your logic using functions in `views.py` and
+connect them with `urls.py` to execute.
 
 

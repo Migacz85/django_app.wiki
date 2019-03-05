@@ -59,4 +59,18 @@ alias env-install="sudo pip3 install -r"
 alias run="python3 manage.py runserver localhost:5000" 
 ```
 
+Remember to update your shell with new settings (select .zshrc, .bashrc, or
+whatever file you are currently using to control your shell):
+
+`source ~/.bashrc` 
+
+6. In settings.py, find this list variable and add name of your app folder:
+
+`INSTALLED_APPS = ['your_app_name' ]`  
+
+7. Don't forget to add your site  to 'ALLOWED_HOSTS' variable.
+
+8. In `your_app_name` create your logic using functions in `views.py` and connect
+them with `urls.py` to execute.
+
 
