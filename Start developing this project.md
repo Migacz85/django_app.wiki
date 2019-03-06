@@ -8,8 +8,10 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## Install project using provided script 
+## Install and run project locally using provided script 
 *Unix/Linux/Mac only*
+
+This is recommended way of running the project locally.
 
 1. Clone project `git clone https://github.com/Migacz85/django_app.git`
 2. Inside cloned project run script `source deploy.sh`
@@ -29,6 +31,13 @@ Search for following lines of code  to set up your environment:
 	export SECRET_KEY=$(<secret.key)
 ```
 
+After running the server following aliases will be avaliable:
+
+- r - run the server again
+- m - make migrations
+- s - create super user
+
+
 Note !*  You can check your environmental variables on your system by typing `env`
 in console. This command will print them all. Be careful to not overwrite them. 
 
@@ -37,7 +46,9 @@ delete them you need to explicitly use `unset MYENV`.
 
 
 ## Manually start project using this commands
-To start developing the  project locally you need to make following steps:
+
+In case you have troubles to run the project using provided script you can 
+start developing the project locally by making following steps:
 
 1. Clone project 
 `git clone this_project_link`
@@ -52,11 +63,18 @@ To start developing the  project locally you need to make following steps:
 6. [Optional] When you will be done, you can quite virtual environment
 `deactivate` 
 
+Set env variables:
+
+```bash
+export DEVELOPMENT=1
+export HOSTNAME='localhost'
+export SECRET_KEY=$(<secret.key)
+```
 
 #### Tip: Quick entering to virtual environment and starting the server
 If you are often use python this can be a good trick for quick creating and entering to the virtual environment and running the server: (just add this to your .bash_profile or .bashrc) 
 
-```
+```bash
 alias env-init="python -m venv venv"
 alias env-enter="source venv/bin/activate"
 alias env-show="pip3 freeze --local"
@@ -69,4 +87,8 @@ whatever file you are currently using to control your shell):
 
 `source ~/.bashrc` 
 
+Afeter that just simply run this command:
 
+`run`
+
+And your project will start on your localhost.
