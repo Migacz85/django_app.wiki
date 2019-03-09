@@ -9,26 +9,30 @@
 
 ## Automatic deployment on heroku
 
-Ensure that you have installed Django app. If you don't have just check Django installation 
-section.
+#### Save git password locally [optional]
 
-For speed up process a little bit with deployment. Run this commands to not type again and again 
+Ensure that you have installed Django app. If you don't have just check Django installation 
+section. To speed up process a little bit with deployment. Run this commands to not type again and again 
 your password and login when pushing the code to github:
 
 This line will turn on this feature on:
 
-`git config credential.helper store`
+	`git config credential.helper store`
 
 This line will turn off this 
 
-`git config --unset credential.helper`
+	`git config --unset credential.helper`
 
-2. Run the script `bash deploy.sh`
-3. You will have 3 options to choose:
+#### Deploy Django using provided script:
+
+1. Run the script `bash deploy.sh`
+2. You will have 3 options to choose:
 	- Start new project 
 	- Create remote repository on heroku
 	- Run server and develop locally  
-4. Type 2 and press enter
+3. Type 2 and press enter
+
+#### Explanation what deploy.sh script will do when executed  with option 2
 
 This script will (make actions only on remote server heroku):
 

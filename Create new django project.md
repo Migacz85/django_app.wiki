@@ -2,6 +2,16 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+    
+## Credits
+## Content
+- The text for section Y was copied from the [Wikipedia article  Z](https://en.wikipedia.org/wiki/Z)
+## Media
+- The photos used in this site were obtained from ...
+## Acknowledgements
+- I received inspiration for this project from X
+  /home/migacz/gifs/markdown-vim-error.gif
+
 - [Install preconfigured  Django using deploy.sh script](#install-preconfigured--django-using-deploysh-script)
 - [Install Django from scratch](#install-django-from-scratch)
   - [Small tip to get started](#small-tip-to-get-started)
@@ -89,6 +99,25 @@ runserver localhost:5000`
 5. Create your own app: (Close piece of functionality in django)
 
 `django-admnin startapp your_app_name`
+
+### Travis integration 
+
+You can add travis by going to:
+
+- [travis link](travis-ci.org)
+- Finding your git repository there and checking
+- After that click on small icon 
+- Select markdown and paste it to your Readme.md
+- Add and confiugre .travis.yml file:
+
+	```python
+		language:
+		python:
+			- "version"
+		install: "pip install -r requirements.txt"
+		script:
+		- SECRET-KEY="secret" ./manage.py test
+	```
 
 ### Small tip to get started
 
