@@ -16,7 +16,7 @@
 
 * [Start developing this project](http://github.com/Migacz85/django_app/wiki/Start-developing-this-project)
 * [Deploy your project on heroku](http://github.com/Migacz85/django_app/wiki/Deploy-on-heroku)
-* [Configuring AWS s3](http://github.com/Migacz85/django_app/wiki/Connecting with AWS s3 cli)
+* [Configuring AWS s3](http://github.com/Migacz85/django_app/wiki/Connecting-with-AWS-s3-cli)
 * [Sqlite3 and admin creation](http://github.com/Migacz85/django_app/wiki/Sqlite3-and-admin-creation)
 
 **Extras**
