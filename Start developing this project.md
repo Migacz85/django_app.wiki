@@ -14,12 +14,17 @@
 This is recommended way of running the project locally.
 
 1. Clone project `git clone https://github.com/Migacz85/django_app.git`
-2. Inside cloned project run script `source deploy.sh`
-3. Give permission to run it by chmod +x deploy.sh 
-4. You will have 3 options to choose:
+2. Install python dependencies  
+
+	`pip install -r /path/to/requirements.txt`
+
+3. Give permission to run provided script by chmod +x deploy.sh 
+4. Inside cloned project run script `source deploy.sh`
+5. You will have 4 options to choose:
 	- Start new project 
 	- Create remote repository on heroku
 	- Run server and develop locally  
+  - Setup environment variables 
 
 This should run the server locally in your browser. If you will inspect `deploy.sh` by 
 editing this file. You will discover that environmental variables can be set there for your needs.

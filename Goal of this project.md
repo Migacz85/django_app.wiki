@@ -2,39 +2,39 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [CODE INSTITUTE - IDEA BUILD AN ISSUE TRACKER](#code-institute---idea-build-an-issue-tracker)
+- [General idea of the project](#general-idea-of-the-project)
+  - [Issues ](#issues-come-in-two-varieties)
+  - [Users will be able to:](#users-will-be-able-to)
+  - [Information on main page:](#information-on-main-page)
+  - [Additional informations:](#additional-informations)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-### CODE INSTITUTE - IDEA BUILD AN ISSUE TRACKER
+## General idea of the project 
 
 The primary entity in the Issue Tracker is a ticket describing a user’s issue,
-and similar to Github’s issue tracker, 
-you should allow users to create:  
+and similar to Github’s issue tracker.
 
-1. tickets, 
-2. comment on tickets, 
-3. and show the status of the ticket  
-	1. (e.g. ‘to do,’
-  2. ‘doing,’ 
-  3. or ‘done’). 
-
-As mentioned, issues come in two varieties: – 
+### Issues 
 
 1. ‘bugs’ (which you’ll fix for free, eventually), 
 2. ‘features’ which you’d only develop if you’re offered enough money. 
 
--  While upvoting bugs is free, 
-Features:
-- to upvote a feature request, users would need to pay some money (with a minimum
+### Users will be able to 
+
+1.  Upvote bugs (signifying ‘I have this too’), 
+	-  Upvoting bugs is free, 
+2.  Upvote feature requests (signifying ‘I want to have this too’). 
+	- Upvote a feature request, users would need to pay some money (with a minimum
 amount of your choice) to pay for your time in working on it. 
+3. Create tickets, 
+4. Comment on tickets, 
+5. Show the status of the ticket  
+	1. to do,
+	2. doing, 
+	3. done.
 
-To help you prioritize your work, your users will
-be able to: 
-1.  upvote bugs (signifying ‘I have this too’), 
-2.  and upvote feature requests (signifying ‘I want to have this too’). 
-
-### Information on main page:
+### Information on main page
 
 - In turn, you promise always to spend at least 50% of your time working on developing the
 highest-paid feature.
@@ -43,9 +43,9 @@ some graphs showing how many bugs or features are tended to on:
   -  a daily, 
   -  weekly
   -  and monthly basis, as well as the 
-  - highest-voted bugs and features. 
+  -  highest-voted bugs and features. 
 
-### Additional information:
+### Additional informations
 
 -  Add any additional pages that would help you attract users to the Issue Tracker (and
 have them pay you well). 

@@ -44,10 +44,11 @@ This script will (make actions only on remote server heroku):
 - Create new super user. 
 - Set up new secret key (saved in secret2.key)
 - Automatically setup env variables on heroku. 
-	- HOSTNAME will be setup up to heroku app link
+  - DATABASE_URL - will be setup to the link of newly created database.
+  - HOSTNAME - will be setup up to heroku app link
   - DEVELOPMENT will be turn on. 
-		- Is set up like that so you will see that website is running. 
-		*- Turn it to 0 in heroku configuration after.*
+	- Is set up like that so you will see that website is running. 
+	- Turn it to 0 in heroku configuration after.
   - SECRET-KEY will be setup to new secret key that can be accessed in secret2.key file
 - Vim plugin for accessing will be turn on
 - At the end your deployed link will be automatically open in your browser.
@@ -63,27 +64,18 @@ Just run
 
 And both heroku and github will be updated.
 
-You will be asked for name of new app on heroku. If you will use illegal
-characters your installation will **fail**. 
-You can then skip the process by pressing ctrl+c and start again. 
-During installation You will be asked few times for your Login to your github
-account along with password. Each time you need to provide it. 
-
-If everything will go smoothly you at the end of the script you should have
+If everything will go smoothly at the end you should have
 your app deployed on heroku server. And your website with deployed link
 will turn on automatically.
 
-This section should describe the process you went through to deploy the project
-to a hosting platform (e.g. GitHub Pages or Heroku).
-
-In particular, you should provide all details of the differences between the
-deployed version and the development version, if any, including:
-- Different values for environment variables (Heroku Config Vars)?
-- Different configuration files?
-- Separate git branch?
-
-In addition, if it is not obvious, you should also describe how to run your
-code locally.
+*Note: This script is created to setup everything on heroku for you* <br>
+*Note: This script should be run only if you want to create new app on heroku with current project* <br>
+*Note: 
+You will be asked for name of new app on heroku. If you will use illegal
+characters your installation will **fail**. 
+You can then skip the process by pressing ctrl+c and start again. 
+During installation You will be asked few times for your login to your github
+account along with password. Each time you need to provide it.*
 
 ## Manually Install vim on heroku:
 
@@ -101,5 +93,4 @@ cd ~/vim
 curl 'https://s3.amazonaws.com/bengoa/vim-static.tar.gz' | tar -xz
 export VIMRUNTIME="$HOME/vim/runtime"
 export PATH="$HOME/vim:$PATH"
-cd -
 ```

@@ -47,7 +47,7 @@
 ## Application Features
 ## App logic
 
-- [ ] Each of the Django apps that form the projectcomponents in an app make sense within the context of that app.
+- [ ] Each of the Django apps that form the project components in an app make sense within the context of that app.
 - [ ] Each of the Django apps that form the project is built correctly and functions well.
 - [ ] Each app matches a natural aspect of the project, with no app being too small or too big.
 - [ ] All files and components in an app make sense within the context of that app.
@@ -83,12 +83,11 @@
 
 ### Appropriate use of Django
 
-The Django file structure is consistent and logical, following the Django conventions.
-All logic appears in the component where it is best suited. e.g., data handling logic is in the models, business logic is in the views
-There is no unneeded complexity.
-The Django file structure is consistent and logical, following the Django conventions.
-All logic appears in the component where it is best suited. e.g., data handling logic is in the models, business logic is in the views
-There is no unneeded complexity.
+- [ ] The Django file structure is consistent and logical, following the Django conventions.
+- [ ] All logic appears in the component where it is best suited. e.g., data handling logic is in the models, business logic is in the views
+- [ ] There is no unneeded complexity.
+- [ ] The Django file structure is consistent and logical, following the Django conventions.
+- [ ] All logic appears in the component where it is best suited. e.g., data handling logic is in the models, business logic is in the views
 
 ## Code Quality
 
@@ -96,8 +95,8 @@ There is no unneeded complexity.
 
 - [ ] Your project includes sufficient custom Python logic to to demonstrate your proficiency in the language	
 - [ ] It includes functions with compound statements such as if conditions and/or loops.	
-- [ ] Your Python code is consistent in style and preferably conforms to the PEP8 style guide	
-- [ ] Check your Python indentation is valid.
+- [x] Your Python code is consistent in style and preferably conforms to the PEP8 style guide	
+- [x] Check your Python indentation is valid.
 
 ### Appropriate use of the template language
 
@@ -111,20 +110,20 @@ There is no unneeded complexity.
 
 - [ ] The project makes good use of a data store (database, or data files such as json) to maintain data in a consistent and well-organized manner.	
 - [ ] The contents of the data store are persisted between requests.	
-- [ ] As Heroku does not support media file upload, have you stored them on an external service?	
+- [x] As Heroku does not support media file upload, have you stored them on an external service?	
 - [ ] The data store configuration is kept in a single location and can be changed easily.	
-- [ ] Regular users are not able to access the data store directly without going through your code.
+- [x] Regular users are not able to access the data store directly without going through your code.
 
 ### Deployment Implementation
 
-- [ ] There are well-kept Procfile, requirements.txt file, settings files, etc., including separate versions/branches of these if relevant.	
-- [ ] All secret keys are hidden in environment variables or in files that are in .gitignore.	
-Debug mode (e.g. in Flask or Django) is disabled for the deployed version
+- [x] There are well-kept Procfile, requirements.txt file, settings files, etc., including separate versions/branches of these if relevant.	
+- [x] All secret keys are hidden in environment variables or in files that are in .gitignore.	
+- [x] Debug mode (e.g. in Flask or Django) is disabled for the deployed version
 
 ### Deployment Write-up
 
-- [ ] Your README describes the deployment procedure including settings files, environment variables, dependencies and any other differences between the dev and live versions	
-- [ ] If you have created an automated script to help deploy the project, you should include it (or link to it) in your write-up.
+- [x] Your README describes the deployment procedure including settings files, environment variables, dependencies and any other differences between the dev and live versions	
+- [x] If you have created an automated script to help deploy the project, you should include it (or link to it) in your write-up.
 
 ### Appropriate use of JavaScript
 
@@ -147,15 +146,17 @@ Debug mode (e.g. in Flask or Django) is disabled for the deployed version
 
 ### Project Purpose
 
-- [ ] The project has a clear, well-defined purpose addressing the needs of a particular target audience (or multiple related audiences).	
+- [x] The project has a clear, well-defined purpose addressing the needs of a particular target audience (or multiple related audiences).	
 - [ ] The project’s purpose is evident to a new user without having to look in the documentation.	
-- [ ] The project’s documentation provides a clear rationale for the development of this project.
+- [x] The project’s documentation provides a clear rationale for the development of this project.
 
 ### UX design
 
-- [ ] The project's documentation describes the UX design work undertaken for this project and the reasoning behind it.	
+- [x] The project's documentation describes the UX design work undertaken for this project and the reasoning behind it.	
 - [ ] Any wireframes, mock-ups, diagrams etc... you created as part of the design process are included in the project
-- [ ] Suitability for purpose
+
+### Suitability for purpose
+
 - [ ] The site's design, as implemented, provides a good solution to the users' demands and expectations.	
 - [ ] A regular user would not immediately think "there's a much better way to do this" about any part of the project.
 
@@ -199,16 +200,9 @@ Debug mode (e.g. in Flask or Django) is disabled for the deployed version
 
 - [ ] All page elements look well on screens as small as 360 pixels wide and as big as 3840 pixels wide (4K).	
 - [ ] The site uses Bootstrap grid sizes or CSS3 media queries to ensure the layout changes appropriately and reflows when the screen is resized.
-- [ ] ### Image Presentation
-- [ ] Graphics are consistent in style and colour.	
-- [ ] The background never distracts from the foreground information.	
-- [ ] All kinds of multimedia content used in the project work well on the different popular browsers.	
-- [ ] Whenever needed, multiple alternative file types are used.	
-- [ ] Images always maintain their original aspect ratio when the screen is resized (crop don’t stretch).	
-- [ ] All images are of sufficient resolution to not appear pixelated.	
-- [ ] Image files are not bigger than is needed - full-screen images are under 3MB, while smaller images are <500kB.	
-- [ ] If any larger files are being loaded, there is a progress indicator.	
-For large video/audio resources, prefer an external hosting platform (e.g., YouTube, S3….)
+
+### Image Presentation
+
 - [ ] Graphics are consistent in style and colour.	
 - [ ] The background never distracts from the foreground information.	
 - [ ] All kinds of multimedia content used in the project work well on the different popular browsers.	
@@ -257,10 +251,10 @@ For large video/audio resources, prefer an external hosting platform (e.g., YouT
 
 ### Version Control
 
-- [ ] Your code is managed in git, with a separate well-named commit for each feature/fix.	
-- [ ] You avoid very large commits, because this makes it harder to understand your development process and may lead the assessor to suspect plagiarism.
-- [ ] Testing implementation
-- [ ] Testing implementation
+- [x] Your code is managed in git, with a separate well-named commit for each feature/fix.	
+- [x] You avoid very large commits, because this makes it harder to understand your development process and may lead the assessor to suspect plagiarism.
+
+## Testing implementation
 
 ### Testing write-up
 
@@ -284,10 +278,10 @@ For large video/audio resources, prefer an external hosting platform (e.g., YouT
 
 ### Deployment implementation
 
-- [ ] Your site is deployed online on Github Pages, Heroku or any other system with full functionality.	
-- [ ] The deployed version is identical to the development version except as explicitly mentioned in the deployment section in the documentation
+- [x] Your site is deployed online on Github Pages, Heroku or any other system with full functionality.	
+- [x] The deployed version is identical to the development version except as explicitly mentioned in the deployment section in the documentation
 
 ### Deployment write-up
 
-- [ ] The deployment procedure is fully documented in a section in the readme file.	
-- [ ] Any differences between the development code and deployed code are fully explained.
+- [x] The deployment procedure is fully documented in a section in the readme file.	
+- [x] Any differences between the development code and deployed code are fully explained.
