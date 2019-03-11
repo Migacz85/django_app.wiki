@@ -3,6 +3,9 @@
 
 
 - [Automatic deployment on heroku](#automatic-deployment-on-heroku)
+    - [Save git password locally [optional]](#save-git-password-locally-optional)
+    - [Deploy Django using provided script:](#deploy-django-using-provided-script)
+    - [Explanation what deploy.sh script will do when executed  with option 2](#explanation-what-deploysh-script-will-do-when-executed--with-option-2)
 - [Manually Install vim on heroku:](#manually-install-vim-on-heroku)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->

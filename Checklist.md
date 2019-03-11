@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Assessment criteria for 4 project (Data Centric Development)](#assessment-criteria-for-4-project-data-centric-development)
+- [Assessment criteria for 5 project](#assessment-criteria-for-5-project)
   - [Application Features](#application-features)
   - [App logic](#app-logic)
     - [Cross-app logic](#cross-app-logic)

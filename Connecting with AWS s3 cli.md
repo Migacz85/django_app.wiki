@@ -1,3 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Setup of amazon aws i3](#setup-of-amazon-aws-i3)
+  - [General plan for setup amazon s3](#general-plan-for-setup-amazon-s3)
+- [Getting started with amazon CLI](#getting-started-with-amazon-cli)
+  - [Get access to amazon cli:](#get-access-to-amazon-cli)
+- [Configuring accounts](#configuring-accounts)
+  - [Advantages of aws-shell:](#advantages-of-aws-shell)
+  - [Installation aws and aws-shell cli](#installation-aws-and-aws-shell-cli)
+- [Executing initial plan and configuring AWS s3 from shell](#executing-initial-plan-and-configuring-aws-s3-from-shell)
+  - [Creating Group](#creating-group)
+  - [Creating User and adding it to group](#creating-user-and-adding-it-to-group)
+  - [Creating a bucket with policy](#creating-a-bucket-with-policy)
+  - [Bucket commads](#bucket-commads)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Setup of amazon aws i3 
 ### General plan for setup amazon s3
 
@@ -152,6 +171,7 @@ future for scripting.
 
 `s3api get-bucket-acl --bucket unicorn2` 
 
+
 5. Turn on static website hosting
 
 `aws s3 website s3://www.mywebsite.com --index-document index.html `
@@ -207,11 +227,11 @@ policy.json:
 
 2. Copying files 
 
-s3 cp local_file s3:/mydestinationbucket 
+`s3 cp local_file s3:/mydestinationbucket` 
 
 3. Show what is in the bucket by:
 
-aws s3 ls s3:/bucket_to_check
+`aws s3 ls s3:/bucket_to_check`
 
 4. Manually sync files from folder with server
 
@@ -223,8 +243,6 @@ option tells Amazon to ensure all the files you upload are publicly readable.
 The –sse options tells Amazon to store these files encrypted at rest. The
 –delete flag tells Amazon to delete any files from your bucket that don’t exist
 in your local folder.
-
-5. aws s3 sync . 
 
 
 **Super usefull links**

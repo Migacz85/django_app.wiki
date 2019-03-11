@@ -2,8 +2,8 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Install project using provided script](#install-project-using-provided-script)
-- [Manually start the project using this commands](#manually-start-the-project-using-this-commands)
+- [Install and run project locally using provided script](#install-and-run-project-locally-using-provided-script)
+- [Manually start project using this commands](#manually-start-project-using-this-commands)
     - [Tip: Quick entering to virtual environment and starting the server](#tip-quick-entering-to-virtual-environment-and-starting-the-server)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->

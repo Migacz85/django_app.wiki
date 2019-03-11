@@ -2,18 +2,9 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-    
-## Credits
-## Content
-- The text for section Y was copied from the [Wikipedia article  Z](https://en.wikipedia.org/wiki/Z)
-## Media
-- The photos used in this site were obtained from ...
-## Acknowledgements
-- I received inspiration for this project from X
-  /home/migacz/gifs/markdown-vim-error.gif
-
 - [Install preconfigured  Django using deploy.sh script](#install-preconfigured--django-using-deploysh-script)
 - [Install Django from scratch](#install-django-from-scratch)
+  - [Travis integration](#travis-integration)
   - [Small tip to get started](#small-tip-to-get-started)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
