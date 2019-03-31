@@ -104,5 +104,4 @@ the best way to help them achieve these things.
 - What colours, typography and design elements will be used?	
 
 ### Wireframes
-* ![Wireframes](https://github.com/Migacz85/django_app/wiki/wireframes.jpg)
-
+![Wireframes](/home/migacz/Coding/www/5project.wiki/django_app.wiki/wireframes2.jpg)
