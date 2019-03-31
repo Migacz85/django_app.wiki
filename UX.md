@@ -1,7 +1,6 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-
 - [User Experience](#user-experience)
   - [Strategy](#strategy)
     - [Focus](#focus)
@@ -105,4 +104,5 @@ the best way to help them achieve these things.
 - What colours, typography and design elements will be used?	
 
 ### Wireframes
+* ![Wireframes](http://github.com/Migacz85/django_app/wiki/wireframes.jpg)
 
