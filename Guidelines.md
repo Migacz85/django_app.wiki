@@ -11,7 +11,7 @@
 Build a web app that fulfills some actual (or imagined) real-world need. This
 can be of your choosing and may be domain specific.
 
-- [ ]  Write a README.md file for your project that explains what the project
+- [x]  Write a README.md file for your project that explains what the project
   does and the need that it fulfills. It should also describe the functionality
 of the project, as well as the technologies used. Detail how the project was
 deployed and tested and if some of the work was based on other code, explain
@@ -20,7 +20,7 @@ without a README.md file will FAIL.  The project must be a brand new Django
 project, composed of multiple apps (an app for each reusable component in your
 project).
 
-- [ ] The project should include an authentication mechanism, allowing a user
+- [x] The project should include an authentication mechanism, allowing a user
   to register and log in, and there should be a good reason as to why the users
 would need to do so. e.g., a user would have to register to persist their
 shopping cart between sessions (otherwise it would be lost).  At least one of
@@ -28,7 +28,7 @@ your Django apps should contain some e-commerce functionality using Stripe.
 This may be a shopping cart checkout, subscription-based payments or single
 payments, etc.
 
-- [ ] Include at least one form with validation that will allow users to create
+- [x] Include at least one form with validation that will allow users to create
   and edit models in the backend (in addition to the authentication mechanism).
 
 - [x] The project will need to connect to a database (e.g., sqlite or Postgres)
@@ -50,7 +50,7 @@ the best tool for each purpose and avoid reinventing the wheel, unless your
 version of the wheel is shinier (and if so, consider also releasing your wheel
 as a standalone open source project).
 
-- [ ] Make sure to test your project extensively. In particular, make sure that
+- [x] Make sure to test your project extensively. In particular, make sure that
   no unhandled exceptions are visible to the users, under any circumstances.
 Use automated Django tests wherever possible. For your JavaScript code,
 consider using Jasmine tests.

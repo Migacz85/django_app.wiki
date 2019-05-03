@@ -3,10 +3,10 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [General idea of the project](#general-idea-of-the-project)
-  - [Issues ](#issues-come-in-two-varieties)
-  - [Users will be able to:](#users-will-be-able-to)
-  - [Information on main page:](#information-on-main-page)
-  - [Additional informations:](#additional-informations)
+  - [Issues](#issues)
+  - [Users will be able to](#users-will-be-able-to)
+  - [Information on main page](#information-on-main-page)
+  - [Additional informations](#additional-informations)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

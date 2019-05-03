@@ -3,8 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Assessment criteria for 5 project](#assessment-criteria-for-5-project)
-  - [Application Features](#application-features)
-  - [App logic](#app-logic)
+  - [Application Features ## App logic](#application-features--app-logic)
     - [Cross-app logic](#cross-app-logic)
     - [E-commerce](#e-commerce)
     - [Authentication and Security](#authentication-and-security)
@@ -18,22 +17,24 @@
     - [Deployment Implementation](#deployment-implementation)
     - [Deployment Write-up](#deployment-write-up)
     - [Appropriate use of JavaScript](#appropriate-use-of-javascript)
-    - [Appropriate use of JavaScript APIs (if used)](#appropriate-use-of-javascript-apis-if-used)
   - [Usability and Real-World application](#usability-and-real-world-application)
     - [Project Purpose](#project-purpose)
     - [UX design](#ux-design)
+    - [Suitability for purpose](#suitability-for-purpose)
     - [Navigation](#navigation)
     - [Ease of Use](#ease-of-use)
     - [Information Architecture](#information-architecture)
     - [Defensive Design](#defensive-design)
   - [Layout and Visual Impact](#layout-and-visual-impact)
     - [Responsive Design](#responsive-design)
+    - [Image Presentation](#image-presentation)
     - [Appropriate use of HTML5](#appropriate-use-of-html5)
     - [Appropriate use of CSS3](#appropriate-use-of-css3)
     - [Appropriate use of code](#appropriate-use-of-code)
   - [Software Development Practices](#software-development-practices)
     - [Directory Structure and File Naming](#directory-structure-and-file-naming)
     - [Version Control](#version-control)
+  - [Testing implementation](#testing-implementation)
     - [Testing write-up](#testing-write-up)
     - [Readme file](#readme-file)
     - [Comments](#comments)
@@ -186,9 +187,9 @@ needs loaded before the body HTML).
 
 ### Suitability for purpose
 
-- [ ] The site's design, as implemented, provides a good solution to the users'
+- [x] The site's design, as implemented, provides a good solution to the users'
   demands and expectations.	
-- [ ] A regular user would not immediately think "there's a much better way to
+- [x] A regular user would not immediately think "there's a much better way to
   do this" about any part of the project.
 
 ### Navigation
@@ -204,17 +205,17 @@ needs loaded before the body HTML).
 
 - [x] It is easy and straightforward for a new user to figure out how to use
   your site without having to read any documentation	
-- [ ] Have you had others (for example, family members, friends and/or other
+- [x] Have you had others (for example, family members, friends and/or other
   students) try out your site and they all said so?	
-- [ ] The site is intuitive to use and never confuses the user or surprise them
+- [x] The site is intuitive to use and never confuses the user or surprise them
   in a negative way.	
-- [ ] The user has full control of their interaction with the project and at no
+- [x] The user has full control of their interaction with the project and at no
   point needs to “fight” it.	
 - [x] The site avoids aggressive automatic pop-ups and autoplay of audio;
   instead of allowing the user to initiate such actions.	
 - [x] All input elements are clearly labelled, and provide placeholders and
   default values whenever relevant.	
-- [ ] The project follows common and consistent UI/UX conventions - there are
+- [x] The project follows common and consistent UI/UX conventions - there are
   plenty of online resources you can take inspiration from, such as GoodUI.
 
 ### Information Architecture
@@ -224,9 +225,9 @@ needs loaded before the body HTML).
 out of place.	
 - [x] Headers are used to convey structure - each section has a header that’s
   easy to see and clear to understand.	
-- [ ] The written language used on your sites is straightforward for the user
+- [x] The written language used on your sites is straightforward for the user
   to follow.	
-- [ ] Whenever relevant, the site provides interactivity to make the
+- [x] Whenever relevant, the site provides interactivity to make the
   information easier to consume.
 
 ### Defensive Design
@@ -327,7 +328,7 @@ should be lower-case only.
 
 ### Testing write-up
 
-- [ ] Your testing (both manual and automated) is well documented either in the
+- [x] Your testing (both manual and automated) is well documented either in the
   README or a separate file.	
 - [x] Your write-up discusses any interesting bugs found and their fixes.	
 - [x] Your write-up mentions and explains any bugs that were left unfixed.
