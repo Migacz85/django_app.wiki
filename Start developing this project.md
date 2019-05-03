@@ -14,21 +14,10 @@
 This is recommended way of running the project locally.
 
 1. Clone project `git clone https://github.com/Migacz85/django_app.git`
-2. Install python dependencies  
 
-	`pip install -r /path/to/requirements.txt`
-
-3. Give permission to run provided script by chmod +x deploy.sh 
-4. Inside cloned project run script `source deploy.sh`
-5. You will have 4 options to choose:
-	- Start new project 
-	- Create remote repository on heroku
-	- Run server and develop locally  
-  - Setup environment variables 
-
-This should run the server locally in your browser. If you will inspect `deploy.sh` by 
-editing this file. You will discover that environmental variables can be set there for your needs.
-Search for following lines of code  to set up your environment: 
+ If you will inspect `deploy.sh` by editing this file. You will discover that
+environmental variables can be set there for your needs.  Search for following
+lines of code  to set up your environment: 
 
 ```bash
   port = 5003
@@ -36,13 +25,27 @@ Search for following lines of code  to set up your environment:
 	export HOSTNAME='localhost'
 	export SECRET_KEY=$(<secret.key)
 ```
+Also setup your secret keys by 
+[editing secrets.sh](#https://github.com/Migacz85/django_app/wiki/Setup-your-secrets)
 
+2. Install python dependencies  
+
+	`pip install -r /path/to/requirements.txt`
+
+3. Give permission to run provided script by chmod +x deploy.sh 
+4. Inside cloned project run script `source deploy.sh`
+5. You will have options to choose:
+	- Start new project 
+	- Create remote repository on heroku
+	- Run server and develop locally  
+        - Setup environment variables 
+
+This should run the server locally in your browser.
 After running the server following aliases will be avaliable:
 
 - r - run the server again
 - m - make migrations
 - s - create super user
-
 
 Note !*  You can check your environmental variables on your system by typing `env`
 in console. This command will print them all. Be careful to not overwrite them. 

@@ -19,7 +19,7 @@ export STRIPE_SECRET='your secret'
 
 `bash deploy.sh`
 
-4. Choose option 4 and press enter
+4. Choose option 4 for setting heroku press 3 set localhost
 
 Your environment variables will be set on heroku. And if you will run
 `deploy.sh` with option 3 (for localhost development). Your localhost app will also respect them.

@@ -29,7 +29,7 @@ This line will turn off this
 #### Deploy Django using provided script:
 
 1. Run the script `bash deploy.sh`
-2. You will have 3 options to choose:
+2. You will have 5 options to choose (one of those are):
 	- Start new project 
 	- Create remote repository on heroku
 	- Run server and develop locally  

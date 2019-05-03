@@ -23,8 +23,8 @@
 # User Experience
 
 In this section I'm  providing insight into the UX process. Focusing on who this
-website is for, what it is that they want to achieve and how your project is
-the best way to help them achieve these things.
+website is for, what users want to achieve and how this project is
+the best way to help achieve these things.
 
 ## Strategy
 
@@ -76,9 +76,6 @@ the best way to help them achieve these things.
 - Where am I? / How did I get here? / What can I do here? / Where can I go?
 
 ### Interaction Design	
-
-- As a user type, I want to perform an action, so that I can achieve a goal.
-
 - The user will be able to make issue/feature, and amend/delete their issue.
 - While upvoting a feature a number should increase in cart so user will understand that he need pay for that feature.
 - Toggle icons, will let the user to select/deselect vote.
