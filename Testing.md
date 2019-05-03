@@ -3,21 +3,21 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Testing](#testing)
-  - [Automated testing](#automated-testing)
-- [Manual tests](#manual-tests)
-  - [[pass] Registration of the user](#pass-registration-of-the-user)
-  - [[pass] Login page test](#pass-login-page-test)
-  - [[pass] Adding new issues](#pass-adding-new-issues)
-  - [[pass] Vote button in bug section](#pass-vote-button-in-bug-section)
-  - [[pass] Vote button in feature section](#pass-vote-button-in-feature-section)
-  - [[pass] Cart should allow to delete items from the list](#pass-cart-should-allow-to-delete-items-from-the-list)
-  - [[pass] Checkout after payment should upvote all features in cart](#pass-checkout-after-payment-should-upvote-all-features-in-cart)
-  - [[pass] When card number is incorrect display message to the user about that](#pass-when-card-number-is-incorrect-display-message-to-the-user-about-that)
-  - [[fail] When calling directly the link  https:/domain.com/checkout/cart_success/ item should not be](#fail-when-calling-directly-the-link--httpsdomaincomcheckoutcart_success-item-should-not-be)
-  - [[pass] Features/Issues should show total number of categorized by status issues on chart page](#pass-featuresissues-should-show-total-number-of-categorized-by-status-issues-on-chart-page)
-- [Additional information about how to create automated tests](#additional-information-about-how-to-create-automated-tests)
+  - [Automated testing:](#automated-testing)
+  - [List of automated tests](#list-of-automated-tests)
   - [Coverage](#coverage)
-- [Requirements for this section](#requirements-for-this-section)
+    - [Manual Coverage](#manual-coverage)
+- [Manual tests](#manual-tests)
+    - [[pass] Registration of the user](#pass-registration-of-the-user)
+    - [[pass] Login page test](#pass-login-page-test)
+    - [[pass] Adding new issues](#pass-adding-new-issues)
+    - [[pass] Vote button in bug section](#pass-vote-button-in-bug-section)
+    - [[pass] Vote button in feature section](#pass-vote-button-in-feature-section)
+    - [[pass] Cart should allow to delete items from the list](#pass-cart-should-allow-to-delete-items-from-the-list)
+    - [[pass] Checkout after payment should upvote all features in cart](#pass-checkout-after-payment-should-upvote-all-features-in-cart)
+    - [[pass] When card number is incorrect display message to the user about that](#pass-when-card-number-is-incorrect-display-message-to-the-user-about-that)
+    - [[fail] When calling directly the link  https:/domain.com/checkout/cart_success/ item should not be](#fail-when-calling-directly-the-link--httpsdomaincomcheckoutcart_success-item-should-not-be)
+    - [[pass] Features/Issues should show total number of categorized by status issues on chart page](#pass-featuresissues-should-show-total-number-of-categorized-by-status-issues-on-chart-page)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -53,24 +53,24 @@ Check this file:
 [Home tests](https://github.com/Migacz85/django_app/blob/master/Home/test_views.py)
 If you are looking for this tests:
 
-"""Home page is loading home.html"""
-"""Register is using registration.html"""
-"""Register link on post is returning status 200"""
-"""Register page can create an new user when details are valid"""
-"""Login page on post is returning status 200"""
-"""Login page is redirecting to home page if user is logged in"""
+- """Home page is loading home.html"""
+- """Register is using registration.html"""
+- """Register link on post is returning status 200"""
+- """Register page can create an new user when details are valid"""
+- """Login page on post is returning status 200"""
+- """Login page is redirecting to home page if user is logged in"""
 
 Check this file:
 [Mail test](https://github.com/Migacz85/django_app/blob/master/Home/test_mail.py)
 If you are looking for this tests:
 
-""" Test if the sending message is correct
+- """ Test if the sending message is correct
 
 [Form tests when user](https://github.com/Migacz85/django_app/blob/master/Home/test_forms.py)
 
-"""Test for matching passwords in  registration form"""
-"""Form is not valid when user don't enter a password"""
-"""Form is valid only when user enter name and password"""
+- """Test for matching passwords in  registration form"""
+- """Form is not valid when user don't enter a password"""
+- """Form is valid only when user enter name and password"""
 
 ### Coverage 
 
@@ -223,11 +223,3 @@ Features from cart should not be upvoted
 
 Expectation:
 Charts should show new properly counted values
-
-## Additional information about how to create automated tests
-
-Test names should start with "test_" string without the quotes. 
-
-1. To run automated tests run in master directory:
-
-`python manage.py test` 
