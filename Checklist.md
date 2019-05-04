@@ -262,7 +262,7 @@ out of place.
 - [x] Images always maintain their original aspect ratio when the screen is
   resized (crop don’t stretch).	
 - [x] All images are of sufficient resolution to not appear pixelated.	
-- [x] Image files are not bigger than is needed - full-screen images are under
+- [ ] Image files are not bigger than is needed - full-screen images are under
   3MB, while smaller images are <500kB.	
 - [x] If any larger files are being loaded, there is a progress indicator.	
 - [x] For large video/audio resources, prefer an external hosting platform

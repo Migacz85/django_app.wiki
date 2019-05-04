@@ -18,6 +18,7 @@
     - [[pass] When card number is incorrect display message to the user about that](#pass-when-card-number-is-incorrect-display-message-to-the-user-about-that)
     - [[fail] When calling directly the link  https:/domain.com/checkout/cart_success/ item should not be](#fail-when-calling-directly-the-link--httpsdomaincomcheckoutcart_success-item-should-not-be)
     - [[pass] Features/Issues should show total number of categorized by status issues on chart page](#pass-featuresissues-should-show-total-number-of-categorized-by-status-issues-on-chart-page)
+- [Bugs](#bugs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -66,7 +67,9 @@ If you are looking for this tests:
 
 - """ Test if the sending message is correct
 
-[Form tests when user](https://github.com/Migacz85/django_app/blob/master/Home/test_forms.py)
+Check this file:
+[Form tests](https://github.com/Migacz85/django_app/blob/master/Home/test_forms.py)
+If you are looking for this tests:
 
 - """Test for matching passwords in  registration form"""
 - """Form is not valid when user don't enter a password"""
@@ -223,3 +226,15 @@ Features from cart should not be upvoted
 
 Expectation:
 Charts should show new properly counted values
+
+
+## Bugs 
+
+Bugs that were left unfixed:
+
+- When using pygal charts are surrounded by `b'\n '` text
+This is causing error in console:
+`Uncaught SyntaxError: Invalid or unexpected token`
+What is strange that this error message is not showing up on Django 1.+ when implemented that way. So I just opened an issue for that:
+
+[However I opened issue](https://github.com/Kozea/pygal/issues/461)

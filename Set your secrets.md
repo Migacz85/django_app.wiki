@@ -30,7 +30,7 @@ echo "Secrets loaded"
 
 3. Run provided script 
 
-`bash deploy.sh`
+`source deploy.sh`
 
 4. Choose option 4 for setting heroku press 3 to set localhost and start server
 
