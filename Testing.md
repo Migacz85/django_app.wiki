@@ -150,7 +150,7 @@ Site should redirect to newly created issue where user can:
 - edit newly created issue
 - go back to the bug list
 
-#### [pass] Vote button in bug section
+#### [pass] Vote button in bug section is adding one vote
 
 1. Go to the bug webpage
 2. Select one bug from the list (you will be redirected to details of this issue) 
@@ -160,6 +160,18 @@ Site should redirect to newly created issue where user can:
 Expectation:
 
 Vote button should toggle and add one, and take one point in votes.
+
+#### [pass] Bug Vote button is working correctly for all users 
+
+
+1. Go to the bug webpage
+2. Select one bug from the list (you will be redirected to details of this issue) 
+3. Click on vote
+4. Logout and login to another user account 
+4. Go to the same issue that was previously upvoted. 
+6. Click upvote
+
+Vote button should add one and then toggle and add one, and take one point in votes.
 
 
 #### [pass] Vote button in feature section
@@ -227,6 +239,15 @@ Features from cart should not be upvoted
 Expectation:
 Charts should show new properly counted values
 
+### [pass] Actions that are reserved for logged users should redirect not logged user to login page
+
+1. Go to details of bug/feature click upvote.
+2. Go to bug/feature list and click add new button.
+
+Expectation:
+
+Redirect to login page.
+
 
 ## Bugs 
 
@@ -237,4 +258,6 @@ This is causing error in console:
 `Uncaught SyntaxError: Invalid or unexpected token`
 What is strange that this error message is not showing up on Django 1.+ when implemented that way. So I just opened an issue for that:
 
-[However I opened issue](https://github.com/Kozea/pygal/issues/461)
+However I opened an issue that [can be checkout here](https://github.com/Kozea/pygal/issues/461)
+
+

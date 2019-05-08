@@ -63,4 +63,20 @@ The old url() still works and is now an alias to re_path, but it is likely to be
 
 `url(r'^(?P<album_id>[0-9])/$', views.detail, name='detail'),`
 
+4. 
 
+During development I had this kind of error 
+
+```
+CVE-2019-11324 More information
+high severity
+Vulnerable versions: < 1.24.2
+Patched version: 1.24.2
+The urllib3 library before 1.24.2 for Python mishandles certain cases where the desired set of CA certificates is different from the OS store of CA certificates, which results in SSL connections succeeding in situations where a verification failure is the correct outcome. This is related to use of the ssl_context, ca_certs, or ca_certs_dir argument.
+```
+
+That was easy fixable by running: 
+
+`pip install urllib3==1.24.2`
+
+`pip3 freeze --local > requirements.txt` 

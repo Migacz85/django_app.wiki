@@ -9,7 +9,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Install and run project locally using provided script 
-*Unix/Linux/Mac only*
+*Unix/Linux/Mac*
 
 This is recommended way of running the project locally.
 
@@ -46,6 +46,11 @@ After running the server following aliases will be avaliable:
 - r - run the server again
 - m - make migrations
 - s - create super user
+
+If you are on windows 10 you should still be able to run provided bash script.
+Navigate to features-> Enable linux subsystem -> Go to store and install ubuntu.
+Check [this movie](https://www.youtube.com/watch?v=xzgwDbe7foQ) if you are interested.
+
 
 Note !*  You can check your environmental variables on your system by typing `env`
 in console. This command will print them all. Be careful to not overwrite them. 
