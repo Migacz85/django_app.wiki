@@ -11,13 +11,15 @@
     - [[pass] Registration of the user](#pass-registration-of-the-user)
     - [[pass] Login page test](#pass-login-page-test)
     - [[pass] Adding new issues](#pass-adding-new-issues)
-    - [[pass] Vote button in bug section](#pass-vote-button-in-bug-section)
+    - [[pass] Vote button in bug section is adding one vote](#pass-vote-button-in-bug-section-is-adding-one-vote)
+    - [[pass] Bug Vote button is working correctly for all users](#pass-bug-vote-button-is-working-correctly-for-all-users)
     - [[pass] Vote button in feature section](#pass-vote-button-in-feature-section)
     - [[pass] Cart should allow to delete items from the list](#pass-cart-should-allow-to-delete-items-from-the-list)
     - [[pass] Checkout after payment should upvote all features in cart](#pass-checkout-after-payment-should-upvote-all-features-in-cart)
     - [[pass] When card number is incorrect display message to the user about that](#pass-when-card-number-is-incorrect-display-message-to-the-user-about-that)
     - [[fail] When calling directly the link  https:/domain.com/checkout/cart_success/ item should not be](#fail-when-calling-directly-the-link--httpsdomaincomcheckoutcart_success-item-should-not-be)
     - [[pass] Features/Issues should show total number of categorized by status issues on chart page](#pass-featuresissues-should-show-total-number-of-categorized-by-status-issues-on-chart-page)
+  - [[pass] Actions that are reserved for logged users should redirect not logged user to login page](#pass-actions-that-are-reserved-for-logged-users-should-redirect-not-logged-user-to-login-page)
 - [Bugs](#bugs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -260,4 +262,5 @@ What is strange that this error message is not showing up on Django 1.+ when imp
 
 However I opened an issue that [can be checkout here](https://github.com/Kozea/pygal/issues/461)
 
-
+- When user is resetting password it should be checked firstly in database if email exist.
+Currently no information is given to the user if email is not in db. But that should be implemented.
